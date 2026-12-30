@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- viewport-fit=cover: у PWA на iPhone safe-area (env) дає відступ від домашньої смужки -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Шагоспутник</title>
+    <!-- «Додати на екран Домівку» на iPhone -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Шагоспутник" />
+    <meta name="theme-color" content="#2A2169" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="icon" href="icons/favicon-32.png" sizes="32x32" />
+    <!-- Глибокі посилання: GitHub Pages віддає 404.html, він складає шлях у sessionStorage,
+         а цей скрипт повертає його роутеру до першого рендера. -->
+    <script>
+      try {
+        var r = sessionStorage.getItem('dobrynya-route');
+        if (r) {
+          sessionStorage.removeItem('dobrynya-route');
+          history.replaceState(null, '', r);
+        }
+      } catch (e) {}
+    </script>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/apps-preview/shagosputnik/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/apps-preview/shagosputnik/_expo/static/js/web/__common-870d52677e5b570a1403f15e72f4fd6b.js" defer></script><script src="/apps-preview/shagosputnik/_expo/static/js/web/entry-6901b63f5a80bf869990e7480c65d50f.js" defer></script>
+</body>
+</html>

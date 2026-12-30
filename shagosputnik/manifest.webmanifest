@@ -1,0 +1,16 @@
+{
+  "name": "Шагоспутник",
+  "short_name": "Шагоспутник",
+  "description": "Бали для дітей і батьків: справи, цілі й спільна сімʼя на всіх телефонах",
+  "lang": "uk",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2A2169",
+  "theme_color": "#2A2169",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
